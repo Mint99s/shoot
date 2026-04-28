@@ -115,6 +115,10 @@ class Item(pygame.sprite.Sprite):
         """获取碰撞遮罩"""
         return self.mask
     
+    def draw(self, screen):
+        """绘制道具"""
+        screen.blit(self.image, self.rect)
+    
     def get_type(self):
         """获取道具类型"""
         return self.item_type
